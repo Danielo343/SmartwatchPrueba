@@ -1,0 +1,17 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/scroll" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:fillViewport="true" android:clipToPadding="false">
+    <LinearLayout android:id="@+id/content" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:gravity="center_horizontal"
+        android:paddingStart="28dp" android:paddingEnd="28dp" android:paddingTop="36dp" android:paddingBottom="40dp">
+        <ImageView android:layout_width="32dp" android:layout_height="32dp" android:src="@drawable/ic_launcher" android:importantForAccessibility="no" />
+        <TextView style="@style/LabTitle" android:text="SmartLab" />
+        <TextView android:id="@+id/subtitle" style="@style/LabText" android:text="Tu laboratorio Wear OS" />
+        <Button android:id="@+id/saludar" style="@style/LabButton" android:text="Saludar" />
+        <Button android:id="@+id/segunda" style="@style/LabButton" android:text="Segunda pantalla" />
+        <Button android:id="@+id/hardware" style="@style/LabButton" android:text="Vibración y audio" />
+        <Button android:id="@+id/sensores" style="@style/LabButton" android:text="Sensores" />
+        <Button android:id="@+id/conexion" style="@style/LabButton" android:text="Conectar al celular" />
+        <Button android:id="@+id/http" style="@style/LabButton" android:text="Probar HTTP" />
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,15 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/scroll" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:fillViewport="true" android:clipToPadding="false">
+    <LinearLayout android:id="@+id/content" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:gravity="center_horizontal"
+        android:paddingStart="28dp" android:paddingEnd="28dp" android:paddingTop="36dp" android:paddingBottom="40dp">
+        <TextView style="@style/LabTitle" android:text="Prueba HTTP" />
+        <TextView android:id="@+id/intro" style="@style/LabText" android:text="Demo GET / POST. Solo se envía un saludo de prueba; no se envían lecturas ni audio." />
+        <EditText android:id="@+id/url" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp" android:textSize="14sp" android:hint="Servidor HTTPS" android:text="https://httpbin.org" android:inputType="textUri" android:maxLength="500" android:importantForAutofill="no" />
+        <Button android:id="@+id/get" style="@style/LabButton" android:text="Consultar · GET" />
+        <Button android:id="@+id/post" style="@style/LabButton" android:text="Enviar saludo · POST" />
+        <TextView android:id="@+id/resultado" style="@style/LabText" android:text="La respuesta aparecerá aquí" />
+        <Button android:id="@+id/volver" style="@style/LabButton" android:text="Volver" />
+    </LinearLayout>
+</ScrollView>

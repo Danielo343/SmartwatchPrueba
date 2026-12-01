@@ -1,0 +1,20 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/scroll" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:fillViewport="true" android:clipToPadding="false">
+    <LinearLayout android:id="@+id/content" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:gravity="center_horizontal"
+        android:paddingStart="28dp" android:paddingEnd="28dp" android:paddingTop="36dp" android:paddingBottom="40dp">
+        <TextView style="@style/LabTitle" android:text="Sensores" />
+        <TextView android:id="@+id/sensor_estado" style="@style/LabText" android:text="Elige un sensor" />
+        <TextView android:id="@+id/lectura" style="@style/LabText" android:text="—" />
+        <Button android:id="@+id/accelerometer" style="@style/LabButton" android:text="Acelerómetro" />
+        <Button android:id="@+id/linear" style="@style/LabButton" android:text="Aceleración lineal" />
+        <Button android:id="@+id/gyro" style="@style/LabButton" android:text="Giroscopio" />
+        <Button android:id="@+id/magnetic" style="@style/LabButton" android:text="Campo magnético" />
+        <Button android:id="@+id/light" style="@style/LabButton" android:text="Luz" />
+        <Button android:id="@+id/pressure" style="@style/LabButton" android:text="Presión" />
+        <Button android:id="@+id/heart" style="@style/LabButton" android:text="Frecuencia cardiaca" />
+        <TextView android:id="@+id/note" style="@style/LabText" android:text="Las lecturas dependen del hardware. Los sensores de ECG, composición corporal y temperatura infrarroja requieren el SDK del fabricante." />
+        <Button android:id="@+id/volver" style="@style/LabButton" android:text="Volver" />
+    </LinearLayout>
+</ScrollView>
